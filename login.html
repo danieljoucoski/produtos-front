@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br" >
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bellota&family=Alice&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<header class="barra-topo">
+    <button id="botao-tema" aria-label="Alternar tema">
+
+        <svg
+            xmlns="http://www.w3.org/2000/svg"  width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"  stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2"></path> <path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path> <path d="m17.66 17.66 1.41 1.41"></path> <path d="M2 12h2"></path> <path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+    </button>
+</header>
+    <main class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <h1>Login</h1>
+                <p>
+                    Entre na sua conta para continuar
+                </p>
+            </div>
+            <div class="login-form">
+                <label for="user">
+                    Email
+                </label>
+                <input
+                    type="email"
+                    id="user"
+                    placeholder="Digite seu email">
+                <label for="senha">
+                    Senha
+                </label>
+                <input
+                    type="password"
+                    id="senha"
+                    placeholder="Digite sua senha">
+                <button
+                    class="btn-login"
+                    onclick="login()">
+                    Entrar
+                </button>
+                <div
+                    class="resultado"
+                    id="resultadoLogin">
+                </div>
+            </div>
+            <div class="login-footer">
+                <span>
+                    Não tem uma conta?
+                </span>
+                <a href="cadastrarUsuario.html">
+                    Cadastre-se
+                </a>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+

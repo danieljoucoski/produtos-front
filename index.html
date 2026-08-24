@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabs com API</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bellota&family=Alice&display=swap" rel="stylesheet">
+</head>
+<header class="barra-topo">
+    <nav class="tabs">
+        <button class="tab-btn active" onclick="abrirTab(0)">
+            Produtos cadastrados
+        </button>
+
+        <button class="tab-btn" onclick="abrirTab(1)">
+            Cadastrar produtos
+        </button>
+    </nav>
+    <button id="botao-tema" aria-label="Alternar tema">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+    </button>
+</header>
+<a id="logout" class="logout-link" onclick="logout()">Logout</a>
+<div class="tab-content active">
+    <h2>Produtos Cadastrados</h2>
+    <div class="search-container">
+        <input type="text" id="busca_caracteristica" placeholder="Buscar por descrição">
+        <button onclick="buscarProdutos()">Buscar</button>
+        <button onclick="listarProdutos()" style="background: #6c757d;">Limpar</button>
+    </div>
+    <div id="listaProdutos" class="produto-list"></div>
+</div>
+<div class="tab-content">
+    <h2>Cadastrar Produtos</h2>
+    <input type="text" id="produto_nome" placeholder="Nome do produto">
+    <input type="text" id="caracteristica" placeholder="caracteristica ex: frio">
+    <input type="number" id="preco" placeholder="preço">
+    <input type="number" id="quantidade" placeholder="quantidade">
+    <button onclick="cadastrarProduto()">Cadastrar produto</button>
+    <div class="resultado" id="resultadoProduto"></div>
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
